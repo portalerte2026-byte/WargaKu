@@ -1,0 +1,4 @@
+signing/
+*.keystore
+local.properties
+build-manual/

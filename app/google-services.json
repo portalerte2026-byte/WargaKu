@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "683540147194",
+    "project_id": "wargaku-2027",
+    "storage_bucket": "wargaku-2027.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:683540147194:android:61923f84606878e7f25243",
+        "android_client_info": {
+          "package_name": "com.wargaku.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsLIAffMsb789HXtX_oDyrO2-gzkEYxHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
